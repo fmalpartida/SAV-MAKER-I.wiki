@@ -12,7 +12,7 @@ To do this, the first thing that you must do is to find their references on the 
 Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:  
 1. Heat a pad (metallic square) with the soldering iron and put a point of tin on top of it.  
 2. Take a component with the tweezers, you put it near the point of tin of the PCB, heat again the tin with the soldering iron and press the component until it place correctly.  
-images/assembly guide/PlacingCapacitors1.JPG  
+![PlacingCapacitors1](https://github.com/the-mentalaist/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingCapacitors1.JPG)  
 3. Put some tin on the other component's side and heat it.  
 https://drive.google.com/file/d/0B4HsbZsAB48wS21fNG1CZnBTVW8/view?usp=sharing  
 4. For a better tin's fixation, put some flux and heat again the two sides of component where you have put the tin.  
