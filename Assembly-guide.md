@@ -76,11 +76,12 @@ The next is to put the USB, he has two parts: the four normal solder’s pin (4 
 
 Coming up next, two components more are placed in their positions (F2 & L1) with superficial solder like we have explicated previously.  
 ![PlacingL1F1](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingL1F1.JPG)  
-  
+
+## LEDs
 The following component placed is the LED (PWR), we must take into account his polarization. You can place it easily if you look below the LED.  
 ![PlacingLed](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingLed.JPG)  
 
-## Diode
+## Rectifying Diode
   
 After, we place the diode, be carefully, it must place the diode’s line in the same position of the PCB's line (D1), this is because the diodes have polarity. **Observe the polarity of the diode**, a line normally indicates the cathode.
 ![PlacingDiode](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingDiode.JPG)  
