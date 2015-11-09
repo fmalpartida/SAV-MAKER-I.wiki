@@ -85,6 +85,6 @@ Special collaboration of:
 Malpartida, Francisco.  
   
   
-PDF file: https://drive.google.com/file/d/0B4HsbZsAB48wT3NESXU2QWU5WVE/view?usp=sharing   
+You can download an assembly guide PDF file here:   
 https://github.com/the-mentalaist/SAV-MAKER-I/blob/master/images/assembly%20guide/SAVMAKERI.pdf
   
