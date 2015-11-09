@@ -5,7 +5,6 @@
 * Flux (paste or fluid).
 * Tweezers
 * Clippers
-* 
 
 #Assembly
 
@@ -30,9 +29,7 @@ Most of components will be placed using the same way as this capacitors, so we a
 3. Put some tin on the other component's side and heat it.  
 ![PlacingCapacitors2](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingCapacitors2.JPG)  
 4. For a better tin's fixation, put some flux and heat again the two sides of component where you have put the tin.  
-  
-When the capacitors are placed, the next thing to do is to place the resonator (Y1). This component is very small and we have to be careful because it is very difficult to place it.  
-![PlacingResonator](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingResonator.JPG) 
+
   
 Next step is to place a 10µF capacitor, this one is polarized (positive side of it with the curve part of the PCB), on this position (C6). You can see it in the next photo (the capacitor is inside of a red circle and the positive and negative sides are painted in red too). Also, we are going to place a 4.7nF, without polarize, on this position. (C7). **Observer the polarity**
 ![PolarizedCapacitor](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PolarizedCapacitor.JPG)  
@@ -40,7 +37,13 @@ This is a photo of the PCB after the first components are placed.
   
 Then you have to place 3 no polarized capacitors of 1µF value on their PCB references (C3, C4, and C12).  
 ![Capacitors1uF](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/Capacitors1uF.JPG)  
-  
+
+## Resonator
+
+When the capacitors are placed, the next thing to do is to place the resonator (Y1). This component is very small and we have to be careful because it is very difficult to place it.  
+![PlacingResonator](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingResonator.JPG) 
+
+## Resistors
 Next components will be 2 resistances of 10KΩ value, on their established places (R2 and R9). The process to place this component is the same process that we have used to place the capacitors as we have explained previously.  
 ![PlacingResistances1](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingResistances1.JPG) 
   
@@ -49,7 +52,9 @@ Resistance of 1MΩ on their position (R1):
   
 Last resistances to place are 2 of 22Ω value, and they are placed on their positions (R4 and R5). Also, we are going to place 1 resistance of 2.2KΩ value in this position (R11).  
 ![PlacingResistances3](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingResistances3.JPG)  
-  
+
+##Microcontroller
+
 The next component is probably the most difficult to place on the PCB: the microprocessor (“micro”), because of the quantity of side-whiskers that it has and the fixation process.  
 Because the process of fixation of the microprocessor is not the same as the process to place the capacitors, we are going to explain it:  
 1. Find the position, and the most important thing, the orientation of the micro. Notice that the circle of the micro and the PCB has to stay in the same position. Be careful with this.  
@@ -61,19 +66,28 @@ Because the process of fixation of the microprocessor is not the same as the pro
 7. Repeat with the other sides of the micro.  
 When the process has finished, the microprocessor will be on his correct position.  
 ![PlacingMicro](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingMicro.JPG)  
+
+## USB Connector
   
 The next is to put the USB, he has two parts: the four normal solder’s pin (4 corners), and the other hand, the pins like the microprocessor that they follow the steps of the last explication.  
 ![USBPlaced](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/USBPlaced.JPG)
-  
+
+## Fuse and filter ferrite
+
 Coming up next, two components more are placed in their positions (F2 & L1) with superficial solder like we have explicated previously.  
 ![PlacingL1F1](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingL1F1.JPG)  
   
 The following component placed is the LED (PWR), we must take into account his polarization. You can place it easily if you look below the LED.  
 ![PlacingLed](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingLed.JPG)  
+
+## Diode
   
-After, we place the diode, be carefully, it must place the diode’s line in the same position of the PCB's line (D1), this is because the diodes have polarization.  
+After, we place the diode, be carefully, it must place the diode’s line in the same position of the PCB's line (D1), this is because the diodes have polarity. **Observe the polarity of the diode**, a line normally indicates the cathode.
 ![PlacingDiode](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingDiode.JPG)  
   
+
+## Connectors
+Leave these till the end since with them fitted, it will be difficult to manipulate the board to place the SMD components.
 The last component placed is a connector (pins).  
 ![PlacingConectors](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingConectors.JPG)  
   
