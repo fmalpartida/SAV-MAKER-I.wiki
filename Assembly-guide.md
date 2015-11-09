@@ -22,7 +22,8 @@ Set you soldering iron to about 300ºC.
 The first step is to place 7 capacitors of 0.1µF value, without polarize, on their respective places (C1, C2, C5, C9, C10, C13 and C14).  
 To do this, the first thing that you must do is to find their references on the PCB and to place the capacitors there.  
   
-Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:
+Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:  
+
 1. Heat a pad (metallic square) with the soldering iron and put a point of tin on top of it.  
 2. Take a component with the tweezers, you put it near the point of tin of the PCB, heat again the tin with the soldering iron and press the component until it place correctly.  
 ![PlacingCapacitors1](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingCapacitors1.JPG)  
@@ -115,5 +116,4 @@ Malpartida, Francisco.
   
   
 You can download an assembly guide PDF file here:   
-https://github.com/the-mentalaist/SAV-MAKER-I/blob/master/images/assembly%20guide/SAVMAKERI.pdf
-  
+https://github.com/the-mentalaist/SAV-MAKER-I/blob/master/images/assembly%20guide/AssemblyGuide.pdf  
