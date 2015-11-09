@@ -1,15 +1,29 @@
-#Under construction
+#Materials
 
-We are going to describe the process to assemble the SAV MAKER I, it is done by the students of Creative Electronics, a BEng Electronic Engineering 4th year module at the University of Malaga, School of Telecommunication (http://etsit.uma.es/).   
+* Solder iron (temperature adjustable).
+* Solder 63/37 or 60/40 with Rosin core.
+* Flux (paste or fluid).
+* Tweezers
+* Clippers
+* 
+
+#Assembly
+
+Assembly process description of the SAV MAKER I. Assembled by students of Creative Electronics, a BEng Electronic Engineering 4th year module at the University of Malaga, School of Telecommunication (http://etsit.uma.es/).   
+
+## PCB layout
 
 The first is to present original PCB like this one:  
 ![PCB without components](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PCBWithoutComponents.JPG)
-As you can see, there isn't any component on the PCB.  
-  
+As you can see, there isn't any component on the PCB.
+Set you soldering iron to about 300ºC.
+
+## Capacitors
+
 The first step is to place 7 capacitors of 0.1µF value, without polarize, on their respective places (C1, C2, C5, C9, C10, C13 and C14).  
 To do this, the first thing that you must do is to find their references on the PCB and to place the capacitors there.  
   
-Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:  
+Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:
 1. Heat a pad (metallic square) with the soldering iron and put a point of tin on top of it.  
 2. Take a component with the tweezers, you put it near the point of tin of the PCB, heat again the tin with the soldering iron and press the component until it place correctly.  
 ![PlacingCapacitors1](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingCapacitors1.JPG)  
@@ -20,7 +34,7 @@ Most of components will be placed using the same way as this capacitors, so we a
 When the capacitors are placed, the next thing to do is to place the resonator (Y1). This component is very small and we have to be careful because it is very difficult to place it.  
 ![PlacingResonator](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PlacingResonator.JPG) 
   
-Next step is to place a 10µF capacitor, this one is polarized (positive side of it with the curve part of the PCB), on this position (C6). You can see it in the next photo (the capacitor is inside of a red circle and the positive and negative sides are painted in red too). Also, we are going to place a 4.7nF, without polarize, on this position. (C7).  
+Next step is to place a 10µF capacitor, this one is polarized (positive side of it with the curve part of the PCB), on this position (C6). You can see it in the next photo (the capacitor is inside of a red circle and the positive and negative sides are painted in red too). Also, we are going to place a 4.7nF, without polarize, on this position. (C7). **Observer the polarity**
 ![PolarizedCapacitor](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/assembly%20guide/PolarizedCapacitor.JPG)  
 This is a photo of the PCB after the first components are placed.  
   
