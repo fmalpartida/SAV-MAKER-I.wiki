@@ -2,8 +2,8 @@
 ![SAV MAKER I Assembly] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/SAV%20MAKER%20I%20RevA%20-%20assembly.png)
 
 ## Part list
-|Qty   | Value | Parts | Reference part |
-| ---- |:------|:------|:---------------|
+|Qty   | Value | Parts | Footprint | Reference part |
+| ---- |:------|:------|:----------|:---------------|
 |1     |S1     | `TAC_SWITCHSMD` | PTS525SKG15JSMTR2 |
 |7     |0.1uF  | `C1, C2, C5, C9, C10, C13, C14` | CAP1206 | VJ1206Y104KXXCW1BC |
 |2     |18pF  | `C15, C16` | CAP1206 | VJ1206A180JXXPW1BC |
@@ -18,7 +18,7 @@
 |1     |Ferrite |`L1`   |WE-CBF_1206W | 2512061027Y1 |
 |1     |ATMEGA32U4-AU | `U1` |ATMEGA32U4-AU |ATMEGA32U4-AU |
 |1     |MBR0520LT| `D1`  | MBR0520LT | MBR0520LT1G |
-|1     |16MHz CRYSTAL |`Q1` | CRYSTAL | ECS-160-20-3X-TR |
+|1     |16MHz CRYSTAL |`Q1` | CRYSTAL 160-20 | ECS-160-20-3X-TR |
 |1     |Red	PWR	|`LED1206`	| SML-LXF1206GC-TR |
 |1     |MINI USB|`USB`|	MINI-USB-SCHIELD-32005-201|10033526-N3212LF|
 |1     |AVR_SPI_PRG_6PTH |`J2` | AVR_SPI_PRG_6PTH	| |
