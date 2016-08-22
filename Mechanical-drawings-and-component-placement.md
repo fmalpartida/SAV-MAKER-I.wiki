@@ -4,7 +4,7 @@
 ## Part list
 |Qty   | Value | Parts | Reference part |
 | ---- |:------|:------|:---------------|
-|1     |S1	   | `TAC_SWITCHSMD` | PTS525SKG15JSMTR2 |
+|1     |S1     | `TAC_SWITCHSMD` | PTS525SKG15JSMTR2 |
 |7     |0.1uF  | `C1, C2, C5, C9, C10, C13, C14` | CAP1206 | VJ1206Y104KXXCW1BC |
 |2     |18pF  | `C15, C16` | CAP1206 | VJ1206A180JXXPW1BC |
 |1     |10uF   |`C6`     |CAP_POL1206	| F931A106MAA |
