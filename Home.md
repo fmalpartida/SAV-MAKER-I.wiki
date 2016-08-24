@@ -10,4 +10,8 @@ Beign an open project where anyone can be part of the design team; anyone can br
 
 It is not a board designed to be sold or manufactured in large quantities, instead it has been designed for anyone to be able to assemble it at home. This is the reason why it uses the largest possible SMD components. However, the design is perfectly fit to be ordered in large quantities. 
 
-Currently the latest version of the board is Rev A, you can find all the related files in the download section.
+The first version (Rev A) was released in the summer of 2015. Currently, the latest version of the board is Rev B, including the following chage:
+
+* The ceramic resonator (small package with built-in load capacitors) is replaced by a crystal oscilator using discrete components, which is easier to manually assemble. 
+
+You can find all the related files in the download section.
