@@ -1,8 +1,6 @@
 ## Component placement and mechanical
 
-![SAV MAKER I Assembly] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/RevB/SAV%20MAKER%20I%20RevB%20-%20assembly.png)
-
-
+![SAV MAKER I Assembly](https://raw.githubusercontent.com/fmalpartida/SAV-MAKER-I/master/images/RevB/SAV%20MAKER%20I%20RevB%20-%20assembly.png)
 
 ## Part list
 |Qty   | Value | Parts | Footprint | Reference part |
