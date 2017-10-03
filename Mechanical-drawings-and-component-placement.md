@@ -2,7 +2,7 @@
 
 ![SAV MAKER I Assembly] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/RevB/SAV%20MAKER%20I%20RevB%20-%20assembly.png)
 
-![PCB without components](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/assembly%20guide/Images/PCBWithoutComponents.JPG)
+
 
 ## Part list
 |Qty   | Value | Parts | Footprint | Reference part |
