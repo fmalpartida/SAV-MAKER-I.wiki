@@ -1,7 +1,7 @@
 ## Specifications
 The SAV MAKER I has the same form factor and connectors as the Arduino Pro, however it uses a different processor, the Atmega32u4. This chip has the same features of the Atmega328 (used in UNO) with the added benefit of having built in USB.
 
-![SAV MAKER I Rev A Render] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/RevB/SAV%20MAKER%20I%20RevB%20top.png)
+![SAV MAKER I Rev A Render](https://raw.githubusercontent.com/fmalpartida/SAV-MAKER-I/master/images/RevB/SAV%20MAKER%20I%20RevB%20top.png)
 
 - **Microcontroller**: ATmega32U4
 - **Operating Voltage**: 5V
