@@ -1,4 +1,5 @@
 ## Component placement and mechanical
+
 ![SAV MAKER I Assembly] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/RevB/SAV%20MAKER%20I%20RevB%20-%20assembly.png)
 
 ## Part list
